@@ -1,0 +1,2894 @@
+[
+  {
+    "id": 1,
+    "doc_id": "fastapi.txt",
+    "source": "fastapi.txt",
+    "file_type": "txt",
+    "text": "FastAPI 是一个 Python Web 框架，常用于构建高性能接口服务。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/fastapi.txt"
+    }
+  },
+  {
+    "id": 2,
+    "doc_id": "langchain.txt",
+    "source": "langchain.txt",
+    "file_type": "txt",
+    "text": "LangChain 是一个用于构建大模型应用的开发框架。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/langchain.txt"
+    }
+  },
+  {
+    "id": 3,
+    "doc_id": "langchain.txt",
+    "source": "langchain.txt",
+    "file_type": "txt",
+    "text": "LangChain 常见用途包括文档加载、文本切分、检索链构建、工具调用以及多步骤任务编排。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/langchain.txt"
+    }
+  },
+  {
+    "id": 4,
+    "doc_id": "langchain.txt",
+    "source": "langchain.txt",
+    "file_type": "txt",
+    "text": "在学习 RAG 时，可以先手写底层流程，再考虑是否引入 LangChain 这样的框架。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/langchain.txt"
+    }
+  },
+  {
+    "id": 5,
+    "doc_id": "rag.txt",
+    "source": "rag.txt",
+    "file_type": "txt",
+    "text": "RAG 是检索增强生成，它的核心思路是先从知识库中检索相关内容，再把检索结果和用户问题一起发送给大模型生成答案。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/rag.txt"
+    }
+  },
+  {
+    "id": 6,
+    "doc_id": "rag.txt",
+    "source": "rag.txt",
+    "file_type": "txt",
+    "text": "RAG 的核心价值在于减少大模型脱离上下文胡乱生成的概率，从而提升回答的准确性和可控性。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/rag.txt"
+    }
+  },
+  {
+    "id": 7,
+    "doc_id": "rag.txt",
+    "source": "rag.txt",
+    "file_type": "txt",
+    "text": "一个基础 RAG 系统通常包括文档读取、文本切分、检索、Prompt 拼接和大模型生成五个环节。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/rag.txt"
+    }
+  },
+  {
+    "id": 8,
+    "doc_id": "vector_db.txt",
+    "source": "vector_db.txt",
+    "file_type": "txt",
+    "text": "Embedding 的作用是把文本转换成向量，从而支持语义相似度检索。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/vector_db.txt"
+    }
+  },
+  {
+    "id": 9,
+    "doc_id": "vector_db.txt",
+    "source": "vector_db.txt",
+    "file_type": "txt",
+    "text": "FAISS 是一个常见的向量检索库，适合做本地向量搜索实验。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/vector_db.txt"
+    }
+  },
+  {
+    "id": 10,
+    "doc_id": "vector_db.txt",
+    "source": "vector_db.txt",
+    "file_type": "txt",
+    "text": "向量检索相比字符匹配检索，更适合处理语义相近但字面表达不同的问题。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/vector_db.txt"
+    }
+  },
+  {
+    "id": 11,
+    "doc_id": "rag_intro.md",
+    "source": "rag_intro.md",
+    "file_type": "md",
+    "text": "RAG（Retrieval-Augmented Generation）是一种结合检索与生成的技术框架。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/rag_intro.md"
+    }
+  },
+  {
+    "id": 12,
+    "doc_id": "rag_intro.md",
+    "source": "rag_intro.md",
+    "file_type": "md",
+    "text": "## 核心流程\n1. 检索相关上下文\n2. 拼接 Prompt\n3. 调用大模型生成答案",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/rag_intro.md"
+    }
+  },
+  {
+    "id": 13,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "第 卷第 期 数智技术研究与应用 1 4 年 月 · ·",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 14,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "2025 8 95 文章编号： （）： / 2097-597X 2025 08-0095-013 DOI 10.26917 j.cnki.issn.2097-597X.2025.08.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 15,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "j.cnki.issn.2097-597X.2025.08.007 基于多模态知识图谱的软件工程问答教学助手的设计与实现 郭琴茹，陈国明，张嘉琛，陈忆群，张 谦，曾艳婷，邱 爽 * * 广东第二师范学院计算机与人工智能学院软件工程系，广州",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 16,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "摘要： 为应对软件工程教学中学生基础差异、教学资源分散及实践指导不足等问题，本文设计实现了 一种基于Coze平台和多模态知识图谱（MMKG）的智能问答助手。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 17,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "基于Coze平台和多模态知识图谱（MMKG）的智能问答助手。该系统采用“多智能体协同+知识图谱驱 动”的架构，通过路由智能体（Router_Agent）、文本检索增强生成智能体（Text_RAG Agent）及图像检索增 强生成智能体（Pi",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 18,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "ext_RAG Agent）及图像检索增 强生成智能体（Picture_RAG Agent）的协作，实现对文本与图像输入（如代码截图、UML图和系统架构图）的 联合解析与动态调度。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 19,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "（如代码截图、UML图和系统架构图）的 联合解析与动态调度。在检索增强生成（RAG）机制支持下，系统融合课程内知识图谱与外部资源，构建 “内部优先、外部补充”的知识调度策略，并结合意图识别、上下文管理和教学导向优化机制，提高问答结 果的准确",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 20,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "意图识别、上下文管理和教学导向优化机制，提高问答结 果的准确性和适配性。为验证系统有效性，构建了300道典型问题的实验语料，分别从文本生成质量、语义 准确性、多模态处理能力及教学成效四个维度进行对比实验。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 21,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "语义 准确性、多模态处理能力及教学成效四个维度进行对比实验。结果表明，与单一大语言模型（LLM）和传统 RAG方案相比，所提系统在生成质量稳定性、多模态识别一致性及教学支持效果等方面表现更佳，促进了 课程目标达成度与高分学生比例的提升。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 22,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "等方面表现更佳，促进了 课程目标达成度与高分学生比例的提升。文章提出的多智能体协同与MMKG融合方法，为软件工程教学中 的智能问答系统在多模态理解、可解释推理与个性化教学支持方面提供了一种可复现的技术路径。 关键词：软件工程问答教学助手；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 23,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "提供了一种可复现的技术路径。 关键词：软件工程问答教学助手；多模态知识图谱；Coze平台；RAG；Agent协同 Design and implementation of a software engineering question⁃an",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 24,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "ftware engineering question⁃answering teaching assistant based on multi⁃modal knowledge graphs Guo Qinru Chen Guoming Zh",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 25,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "aphs Guo Qinru Chen Guoming Zhang Jiachen Chen Yiqun Zhang Qian Zeng Yanting Qiu Shuang * * , , , , , , Department of So",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 26,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "* , , , , , , Department of Software Engineering, School of Computer Science and Artificial Intelligence, Guangdong Univ",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 27,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "l Intelligence, Guangdong University of Education, Guangzhou 510303, China 收稿日期：2025-06-01 修订日期：2025-08-07 基金项目：广东省教育科学规",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 28,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "修订日期：2025-08-07 基金项目：广东省教育科学规划课题（2025GXJK0476，2024GXJK635）；广东省本科高校教学质量与教学改革工程建设项 目（880）；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 29,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "；广东省本科高校教学质量与教学改革工程建设项 目（880）；高等教育教学改革项目（2024jxgg54，2023jxgg43，2024shsjjd01，2025jxgg34）；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 30,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "gg43，2024shsjjd01，2025jxgg34）；高校数字化精品课程建 设项目：线上线下混合式课程（软件工程PX-117251592，数据库系统原理21）；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 31,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "程（软件工程PX-117251592，数据库系统原理21）；高校数字化精品课程建设项 目：行业企业资源库（PX-119251573，PX-119251652） 作者简介：郭琴茹（2005年生），女，本科生；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 32,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "51652） 作者简介：郭琴茹（2005年生），女，本科生；研究方向为多模态知识图谱、图像分类 陈国明（1977年生），男，博士，教授；研究方向为机器学习、多模态情感识别等； 通信作者，E⁃mail：isscgm@163.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 33,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "情感识别等； 通信作者，E⁃mail：isscgm@163.com * 张嘉琛（1990年生），女，硕士；研究方向为软件开发、图像处理 陈忆群（1979年生），女，博士，副教授；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 34,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "件开发、图像处理 陈忆群（1979年生），女，博士，副教授；研究方向为机器学习、数据挖掘 张 谦（1979年生），男，硕士，副教授；研究方向为无人机系统与机器人控制、信息化教学设计 曾艳婷（2001年生），女，本科生；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 35,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=1",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "人控制、信息化教学设计 曾艳婷（2001年生），女，本科生；研究方向为多模态知识图谱、图像分类 邱 爽（1990年生），女，博士，讲师；研究方向为自然语言处理等； 通信作者，E⁃mail：626712413@qq.com *",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 1
+    }
+  },
+  {
+    "id": 36,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "· · 数智技术研究与应用 年 96 2025 Abstract: This study aims to improve software engineering education by designing an intelligent",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 37,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "n by designing an intelligent question-answering teaching （） assistant on the Coze platform, utilizing a multimodal know",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 38,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "m, utilizing a multimodal knowledge graph MMKG and multi-agent collaborative architecture.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 39,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "nt collaborative architecture. The system, driven by the knowledge graph, uses Router, Text-RAG, and Picture-RAG agents",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 40,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "t-RAG, and Picture-RAG agents to analyze and schedule multimodal in⁃ （） puts like code screenshots and UML diagrams.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 41,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "screenshots and UML diagrams. With retrieval-augmented generation RAG , the system integrates internal and ex⁃ ternal a",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 42,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "ates internal and ex⁃ ternal authoritative resources and supports answer accuracy and instructional adaptability through",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 43,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "ructional adaptability through intent recognition and teaching- oriented optimization.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 44,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "aching- oriented optimization. Comparative experiments show the proposed system performs better than single large langua",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 45,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "etter than single large language models and traditional RAG methods in text generation quality and teaching effectivenes",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 46,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "lity and teaching effectiveness. The study's findings contribute to the development of intelligent question-answering sy",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 47,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "elligent question-answering systems in software engineering education, particularly in multimodal understanding and pers",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 48,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "timodal understanding and person⁃ alized teaching support. Keywords: software engineering QA teaching assistant;",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 49,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "neering QA teaching assistant; multi⁃modal knowledge graph; Coze platform; RAG;",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 50,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "dge graph; Coze platform; RAG; Agent collaboration 0 引言 向课程中，有助于学生掌握复杂编程任务，适 用于大班教学与远程教学场景（， 随着大语言模型（，） Konstan et al.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 51,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "场景（， 随着大语言模型（，） Konstan et al. large language model LLM）。然而，现有研究与系统方案在复杂教学 等人工智能技术的快速发展，智能问答系统在 1997 与工程实践场景中仍暴露出一定的局限性。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 52,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "问答系统在 1997 与工程实践场景中仍暴露出一定的局限性。以 教育领域的应用日益广泛，并在一定程度上促 单一大语言模型或基于单模态检索为核心的问 进了学习效率与学习动机的提升（，）。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 53,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "于单模态检索为核心的问 进了学习效率与学习动机的提升（，）。 Woolf 2008 答系统，往往难以在代码、模型图与系统结构 相较于通识类课程，软件工程教学具有显著的 图等异构工件之间建立稳定且一致的语义关联， 实践性、情境性与多模态特征。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 54,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "之间建立稳定且一致的语义关联， 实践性、情境性与多模态特征。学习过程中， 从而限制了其对复杂问题的整体理解能力。进 学生需要在代码、系统架构图、 模型、运 UML 一步来看，传统知识图谱构建方法仍以文本知 行日志及报错信息等多种异构工件之间",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 55,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "识图谱构建方法仍以文本知 行日志及报错信息等多种异构工件之间频繁切 识建模为主，对于代码、 图及系统架构图 换，处理跨概念、跨表示形式的紧密知识关联；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 56,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "图及系统架构图 换，处理跨概念、跨表示形式的紧密知识关联； UML 等非文本教学与工程工件，缺乏统一的表示框 同时，软件工程教学对实践反馈的及时性与可 架与有效的推理机制。在此基础上，多源信息 追溯性提出了更高要求。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 57,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "有效的推理机制。在此基础上，多源信息 追溯性提出了更高要求。 的调度与协同过程普遍缺乏可解释的策略支持， 然而，在实际教学中仍存在诸多制约教学 使系统在面对动态、多模态输入时难以实现稳 效果提升的问题。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 58,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "使系统在面对动态、多模态输入时难以实现稳 效果提升的问题。学生在知识基础与学习能力方 定、可靠的知识融合与响应。 面差异显著，学习路径高度分散，统一教学模式 基于上述分析，本文认为有必要从多模态 难以满足个性化指导需求；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 59,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "于上述分析，本文认为有必要从多模态 难以满足个性化指导需求；同时，教学资源来源 知识组织与智能调度机制两个层面，对现有智 多样且分布零散，缺乏有效的知识整合与语义关 能教学系统进行系统性改进。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 60,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "零散，缺乏有效的知识整合与语义关 能教学系统进行系统性改进。首先，通过构建 联机制，导致资源检索与利用效率较低。在实验 与项目实践教学中，学生对实时、精准指导的依 多模态知识图谱并实现统一建模与语义检索， 赖程度较高，而传统问答系统受限于知",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 61,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "实现统一建模与语义检索， 赖程度较高，而传统问答系统受限于知识表示与 有效整合代码、模型图与文本等异构学习工件， 推理能力，难以应对复杂教学情境下的诊断与分 降低学生在不同知识载体之间频繁切换所带来 析任务。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 62,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "诊断与分 降低学生在不同知识载体之间频繁切换所带来 析任务。此外，在大班授课与混合式教学环境 的认知负担；同时，为学习过程提供可追溯、 下，教师难以为所有学生持续提供高质量反馈， 可解释的支持机制。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 63,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "，教师难以为所有学生持续提供高质量反馈， 可解释的支持机制。其次，在大班授课与混合 教学支持供需失衡问题进一步凸显。 式教学场景下，引入多智能体协同调度机制， 上述问题使得传统课堂教学模式及单一智 将复杂教学问题进行合理分解与分工处理，有",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 64,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "教学模式及单一智 将复杂教学问题进行合理分解与分工处理，有 能问答系统在代码理解、系统分析与错误诊断 助于提升系统反馈的及时性与针对性。进一步 等关键环节中存在明显的局限性。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 65,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "反馈的及时性与针对性。进一步 等关键环节中存在明显的局限性。已有研究表 地，将代码、 图、系统架构图以及报错截 UML 明，基于自然语言处理与机器学习技术构建的 图等典型软件工程工件纳入统一语义空间，通 智能辅导系统有助于提升学生的学习动机",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 66,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "件纳入统一语义空间，通 智能辅导系统有助于提升学生的学习动机与学 过跨模态证据聚合强化问题理解与推理能力， 习体验（，）；同时，引入智能推荐与 从而更好地契合软件工程教学的实践特征。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 67,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=2",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "同时，引入智能推荐与 从而更好地契合软件工程教学的实践特征。最 Woolf 2008 实践反馈机制的教学系统在软件工程等实践导 后，结合“双通路”知识调度策略，对不同知",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": 68,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "第 期 郭琴茹，等：基于多模态知识图谱的软件工程问答教学助手的设计与实现 · · 4 97 识来源的使用边界与教学内容的可信度进行可 关键技术与应用价值，凸显其在资源整合与个 控管理，为系统在复杂教学情境中的稳定运行 性化教学支持中的作用。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 69,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "理，为系统在复杂教学情境中的稳定运行 性化教学支持中的作用。随着教育内容规模与 与决策可靠性提供保障。 复杂度的持续提升，依赖专家规则与人工标注 为此，本文提出一种基于 平台与多模态 的传统构建方法逐渐暴露出成本高、更新周期 Coze 知识",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 70,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "态 的传统构建方法逐渐暴露出成本高、更新周期 Coze 知识图谱（，） 长及扩展性不足等问题。相关研究（孟凯凯， multi⁃modal knowledge graph MMKG 的软件工程问答教学助手，构建“多智能体协；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 71,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "aph MMKG 的软件工程问答教学助手，构建“多智能体协；张思禹，）指出，传统知识图谱及其下 2025 2024 同 知识图谱驱动”的整体架构。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 72,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "谱及其下 2025 2024 同 知识图谱驱动”的整体架构。系统采用 游实体链接与推荐方法在面对多模态数据时，普 + 遍存在人工构建成本高、结构静态、难以持续演 负责意图识别与任务分流，由 Router_Agent 化等问题，难以支撑复杂语",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 73,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "分流，由 Router_Agent 化等问题，难以支撑复杂语义关系的长期维护与 与 分别完成 Text_RAG Agent Picture_RAG Agent 应用扩展，从而推动研究重心逐步转向面向多模 文本与图像模态的检索增强生成（ret",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 74,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "究重心逐步转向面向多模 文本与图像模态的检索增强生成（retrieval⁃ 态知识图谱的自动化构建与智能更新技术。，），并在上下文管理 augmented generation RAG 生成式人工智能，尤其是大语言模型的出 与教学导向优化机",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 75,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "AG 生成式人工智能，尤其是大语言模型的出 与教学导向优化机制支持下实现多模态结果对 现，为知识图谱的自动构建与语义增强提供了 齐。各智能体通过“分流—并行—汇聚—优化” 新的技术范式。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 76,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "齐。各智能体通过“分流—并行—汇聚—优化” 新的技术范式。近年来，相关研究逐步形成 的协同机制协作，保障知识覆盖的完整性与教 “结构化知识与语言模型相互增强”的融合思 学响应的相关性。同时，系统采用“内部优先、 路。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 77,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "”的融合思 学响应的相关性。同时，系统采用“内部优先、 路。例如，曹荣荣等（）系统综述了知识图 外部补充”的双通路知识调度策略，在提升输 2025 谱与大语言模型的融合框架与关键技术路径， 出准确性与可解释性的同时兼顾知识更新的时 深入阐释",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 78,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "术路径， 出准确性与可解释性的同时兼顾知识更新的时 深入阐释了显式知识结构对语言生成过程的约 效性， 平台为系统提供了可编排、可扩展 Coze 束作用，以及大语言模型在知识补全与推理任 的工程实现支撑。 务中的潜在价值；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 79,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "言模型在知识补全与推理任 的工程实现支撑。 务中的潜在价值； 等（）的研究表明， 综上，本文围绕软件工程教学场景，在理 Guo 2024 引入知识图谱作为外部知识源能够为大语言模 论、方法与应用层面进行了系统探索。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 80,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "外部知识源能够为大语言模 论、方法与应用层面进行了系统探索。首先， 型提供结构化支持，从而提升复杂任务推理的 构建了“目标—意图—检索—生成”的闭环智 一致性与稳定性。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 81,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "构建了“目标—意图—检索—生成”的闭环智 一致性与稳定性。在具体方法上， 等（） 能问答框架，并引入融合多模态知识图谱的跨 Bi 2024 提出面向代码领域的生成式知识图谱构建框架 模态语义对齐与知识调度机制。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 82,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "码领域的生成式知识图谱构建框架 模态语义对齐与知识调度机制。其次，提出融 （），实现了领域知识的自动抽取与快 合多智能体协同与“双通路”检索增强生成的 Code KGC 速生成；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 83,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "体协同与“双通路”检索增强生成的 Code KGC 速生成； 与 （）则提出 Canal⁃Esteve Gutiérrez 2024 可编排问答方法，有效提升了系统在复杂教学 基于 将教学材料自动转换为知识图谱的方 LLM 场景下的推理稳定",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 84,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "将教学材料自动转换为知识图谱的方 LLM 场景下的推理稳定性与响应能力。最后，通过 法，为教育场景中的“知识单元抽取—层次化 真实教学场景验证了系统在代码理解、架构解 组织”提供了可行方案。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 85,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "教学场景验证了系统在代码理解、架构解 组织”提供了可行方案。然而，现有研究普遍 析与错误诊断等任务中的有效性，增强了软件 指出， 驱动的知识图谱构建仍存在生成结 LLM 工程教学支持系统的实用性与可扩展性。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 86,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "建仍存在生成结 LLM 工程教学支持系统的实用性与可扩展性。 果验证不足、多模态资源建模能力有限，以及 缺乏面向软件工程等实践导向课程的专用建模 1 相关工作 方法等问题。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 87,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "软件工程等实践导向课程的专用建模 1 相关工作 方法等问题。 教育知识图谱作为智能教育系统中实现知 多模态知识图谱（）通过融合文本、 MMKG 识组织与语义表示的重要基础设施，其构建方 图像、代码及表格等多种信息载体，实现知识 式已由早期以",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 88,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "建方 图像、代码及表格等多种信息载体，实现知识 式已由早期以人工规则和专家经验为主，逐步 的多维表达与跨模态关联，被认为是提升复杂 向自动化与智能化方向演进。早期研究主要聚 推理与智能问答能力的重要方向。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 89,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "能化方向演进。早期研究主要聚 推理与智能问答能力的重要方向。王雪等 焦于知识规范、概念模型及应用框架设计，强 （）与 等（）指出，多模态联合建模 2025 Chen 2023 调知识的结构化表达与教学资源整合。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 90,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "25 Chen 2023 调知识的结构化表达与教学资源整合。例如， 是实现复杂语义理解与深度推理的关键基础。 等（）提出了基于词向量的教育知识图谱 现有研究主要围绕模态对齐、特征融合与跨模 Ain 2023 构建方法，为知识单元建模与语义关",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 91,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "合与跨模 Ain 2023 构建方法，为知识单元建模与语义关联提供了 态推理展开。 等（）与 等（）通过将 Lu 2024 Li 2023 技术路径；高茂和张丽萍（）从多模态教育 多模态信息映射到统一语义表示空间，并通过",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 92,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=3",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "资源融合角度系统阐释了教育知识图谱的内涵、 跨模态交互机制改善实体对齐性能，从而缓解",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": 93,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=4",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "· · 数智技术研究与应用 年 98 2025 多模态语义异构问题；李华昱等（）与王会 （）动态适应能力有限，难以应对软件工 2022 2 勇等（）分别从关系抽取与联合表示学习的 程知识更新快、任务类型多样的教学特点；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": 94,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=4",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "角度验证了多模态信息对知识建模精度的提升 （）场景针对性不足，缺乏面向代码理解、",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": 95,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=4",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "作用。在工业场景（黄好阳 等，）、智能教 项目实践与工具链协作的多模态推理与诊断机制。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": 96,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "第 期 郭琴茹，等：基于多模态知识图谱的软件工程问答教学助手的设计与实现 · · 4 99 输入识别为入口，依次完成意图识别与任务分 如图、图 所示。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 97,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "输入识别为入口，依次完成意图识别与任务分 如图、图 所示。 3 4 流、知识检索与证据聚合、语义推理与答案生 成，以及教学导向重构与反馈沉淀，形成“输 入—检索—生成—校验—沉淀”的闭环流程。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 98,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "反馈沉淀，形成“输 入—检索—生成—校验—沉淀”的闭环流程。整 体架构采用模块解耦与可编排设计，便于扩展知 识源、插件能力与教学策略，具备较好的可迁移 性，适用于高校大班教学与混合式教学场景。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 99,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "，具备较好的可迁移 性，适用于高校大班教学与混合式教学场景。 多多智智能能体体智智能能协协同同架架构构 针对传统软件工程教学中资源孤立、响应 迟缓及内容适配不足等问题，本文提出“多智能 体协同 知识图谱增强”的智能教学架构。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 100,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "题，本文提出“多智能 体协同 知识图谱增强”的智能教学架构。该架 + 构将教学问答任务拆分为若干可并行的子任务， 依托智能体分工协作实现高效响应与精准知识匹 配。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 101,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "的子任务， 依托智能体分工协作实现高效响应与精准知识匹 配。总体流程为： 对输入模态与任 Router_Agent 务类型进行判定并完成路由； 与 Text_RAG Agent 分别处理文本与图像信息并执 Picture_RAG Agent",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 102,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "别处理文本与图像信息并执 Picture_RAG Agent 行检索增强生成（）；融合层对多通路输出进 RAG 行一致性校验与冲突消解，最终输出面向教学的 图 3 Router_Agent详细设置图 结构化答案。核心模块如下。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 103,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "outer_Agent详细设置图 结构化答案。核心模块如下。 RRoouutteerr__AAggeenn（（tt 输输入入分分流流中中枢枢）） 负责输入模态识别与任务分 Router_Agent 流，不直接参与知识检索与推理计算。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 104,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "Router_Agent 流，不直接参与知识检索与推理计算。其策略 为：对纯文本输入，直接路由至 Text_RAG；对图像输入，先通过 与图像解析识 Agent OCR 别图像类型（代码截图、架构图、 图、报错截 UML 图等），再路由至；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 105,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "（代码截图、架构图、 图、报错截 UML 图等），再路由至；对图文混 Picture_RAG Agent 合输入，将文本与图像拆分为子任务并分别路 由，在下游进行结果融合。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 106,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "，将文本与图像拆分为子任务并分别路 由，在下游进行结果融合。该模块的作用在于 保障任务分配的正确性与对话上下文的一致性， 从而为后续检索与生成提供稳定输入。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 107,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "性与对话上下文的一致性， 从而为后续检索与生成提供稳定输入。 TTeexxtt__RRAAGG AAggeenn（（tt 文文本本问问答答引引擎擎）） 是文本通路的核心知识处理 Text_RAG Agent 单元。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 108,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "文本通路的核心知识处理 Text_RAG Agent 单元。该模块首先对输入文本进行问题解析与噪 声过滤，抽取核心任务与约束条件；随后采用向 量检索等方式从本地课程知识库与知识图谱中召 回相关证据片段并整合上下文；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 109,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "从本地课程知识库与知识图谱中召 回相关证据片段并整合上下文；最后调用平台大 模型（豆包）对证据进行教学化重构，生成结 1.6 构化、可解释且具有教学引导意义的回答。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 110,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "重构，生成结 1.6 构化、可解释且具有教学引导意义的回答。该通 路重点解决“概念解释—方法步骤—规范约束— 示例演示”等典型文本类教学问题。 与 的详细设置分别 图 4 Text_RAG详细设置图 Router_Agent Text_RA",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 111,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=5",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "_RAG详细设置图 Router_Agent Text_RAG",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": 112,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "· · 数智技术研究与应用 年 100 2025 PPiiccttuurree__RRAAGG AAggeenn（（tt 图图像像解解析析专专家家）） 索或意图澄清。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 113,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "enn（（tt 图图像像解解析析专专家家）） 索或意图澄清。该机制实现了多模态输入的统 一解析与分流，并在知识检索与答案生成中体 面向图像输入（如代码截 Picture_RAG Agent 现“内部知识优先、外部资源补充回退”的策 图、 图",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 114,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "gent 现“内部知识优先、外部资源补充回退”的策 图、 图、系统架构图、报错截图等），负责从 UML 略优势，从而提升系统的知识覆盖深度与教学 非文本模态中提取有效信息并生成面向教学的 响应效率。 解答。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 115,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "非文本模态中提取有效信息并生成面向教学的 响应效率。 解答。其流程为： 视觉识别：调用多模态解 ① 析插件对图像进行语义分割与元素识别，完成 知知识识库库构构建建与与动动态态链链接接机机制制 文本提取与图形要素定位。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 116,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "构建建与与动动态态链链接接机机制制 文本提取与图形要素定位。 语义抽取： 为兼顾知识覆盖率与时效性，本文构建了 OCR ② 若检测到代码，则将 结果转化为可检索文 面向软件工程课程的结构化知识库，覆盖软件 OCR 本并结合 等插件进行知识查",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 117,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "的结构化知识库，覆盖软件 OCR 本并结合 等插件进行知识查询；若检测 过程模型、需求与设计方法、体系结构、开发 chaxun 到 架构图，则抽取关键实体与关系，利用 工具链、测试与质量保障等模块。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 118,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "，则抽取关键实体与关系，利用 工具链、测试与质量保障等模块。知识库整合 UML/ 生成层级化语义表示，并结 权威教材、课程讲义、主流技术文档及开源资 generate Tree Mind 合课程建模规范生成解释与改进建议；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 119,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "te Tree Mind 合课程建模规范生成解释与改进建议；若检测 源，并通过动态链接方式关联、、 IEEE ACM 到报错截图或命令行输出，则进行错误模式识 等外部高质量资源，实现内容补充与扩 MOOC 别与原因定位，输出包含“问题诊断—",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 120,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "现内容补充与扩 MOOC 别与原因定位，输出包含“问题诊断—原因分 展。为降低知识陈旧风险，系统引入增量更新 析—修复建议”的结构化答案。 策略，对可公开获取且具有明确来源标识的内 详细设置如图 所示。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 121,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "略，对可公开获取且具有明确来源标识的内 详细设置如图 所示。 容进行周期性同步，并保留来源与时间戳以支 Picture_RAG 5 持后续审计与追溯。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 122,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "与时间戳以支 Picture_RAG 5 持后续审计与追溯。 在结构设计上，知识库不仅包含课程核心 概念与方法，还纳入常见数据结构与工程图示 类知识（如数组、链表、二叉树、死锁、有向图、流 程图、网络拓扑等）对应的典型问答与图表样例。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 123,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "锁、有向图、流 程图、网络拓扑等）对应的典型问答与图表样例。 通过知识图谱建模将离散对象组织为“概念— 属性—关系”的语义网络，以支持复杂语义检 索与跨主题推理。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 124,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "属性—关系”的语义网络，以支持复杂语义检 索与跨主题推理。同时，系统收录相关学术论 文及作者信息，用于补充权威解释与研究依据， 为教学与科研活动提供可检索的参考支撑。 软件工程知识图谱相关论文的数据结构如 图 所示。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 125,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "教教学学问问答答处处理理工工作作流流设设计计 为保障回答的准确性、可解释性与教学适 配性，系统采用“内部知识优先 外部资源补 + 充”的双通路工作流，并在关键节点引入质量 控制与闭环沉淀机制。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 126,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "”的双通路工作流，并在关键节点引入质量 控制与闭环沉淀机制。整体流程划分为六个阶 图 5 Picture_RAG详细设置图 段：问题整理与标准化、内部检索与路径判定、 外部补充与证据萃取、答案生成与一致性校验、 在系统运行过程中，多智能体通",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 127,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "据萃取、答案生成与一致性校验、 在系统运行过程中，多智能体通过“任务分 交互知识沉淀、结果整合与输出。 流—并行处理—结果汇聚—一致性优化”的协同 问问题题整整理理与与标标准准化化 机制完成闭环推理： 负责维护上下 Router_Agent",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 128,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "机制完成闭环推理： 负责维护上下 Router_Agent 文与路由决策； 与 在进入检索阶段前，系统对自然语言输入 Text_RAG Agent Picture_RAG 在各自通路中执行检索与推理，并更新共 进行分层解析与结构化归纳，以",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 129,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "通路中执行检索与推理，并更新共 进行分层解析与结构化归纳，以提升计算可用 Agent 享语义缓存；融合层依据置信度与语义一致性 性与检索一致性。该环节采用“系统提示词 用 + 进行加权整合与冲突消解，必要时触发回溯检 户提示词”的双层约束：",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 130,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=6",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "加权整合与冲突消解，必要时触发回溯检 户提示词”的双层约束：系统提示词定义模型",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": 131,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "第 期 郭琴茹，等：基于多模态知识图谱的软件工程问答教学助手的设计与实现 · · 4 101 图 6 软件工程知识图谱相关论文的数据结构 角色与抽取目标，用户提示词规定输出字段与 网页进行跨域检索。对抓取结果进行正文解析 格式。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 132,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "输出字段与 网页进行跨域检索。对抓取结果进行正文解析 格式。系统进行语义裁剪，去除情绪化与冗余 与语义筛选，剔除广告与低价值段落，保留定 表达；将问题拆解为主体（）、诉求目标 义、原理、方法步骤、代码片段与实验数据等 subject （）、",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 133,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "原理、方法步骤、代码片段与实验数据等 subject （）、限制条件（）与上下文提示 关键信息；随后执行去重与结构化重组，以 request constraints （）；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 134,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "构化重组，以 request constraints （）；对模糊指代与缺省信息结合上下文 格式（、、、） context JSON source snippet key_point timestamp 进行补全。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 135,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "ppet key_point timestamp 进行补全。最终输出包含精炼问题与预定义 写入证据池，并与内部检索结果统一汇聚以支 架构的结构化查询对象，为后续检索与路 撑可追溯输出。 JSON 径选择提供稳定输入接口。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 136,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "检索与路 撑可追溯输出。 JSON 径选择提供稳定输入接口。 答答案案生生成成与与一一致致性性校校验验 内内部部检检索索与与路路径径判判定定 精校阶段以原始提问 与上游 user_question 系统在内部知识图谱与课程知识库上采用 证据",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 137,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "question 系统在内部知识图谱与课程知识库上采用 证据 为依据，对候选内容进行 previous_content “关键词匹配 语义向量召回”的混合检索，生 语义对齐与严格裁剪：先剔除无关表述，仅保 + 成候选结果列表 （包含候选文档",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 138,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "剪：先剔除无关表述，仅保 + 成候选结果列表 （包含候选文档、命 留支撑结论的证据；再将内容组织为“总—分” output_list ID 中文本片段与置信度评分）。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 139,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "” output_list ID 中文本片段与置信度评分）。当 结构或因果链推理，必要时对术语进行教学化 score output_list 非空且最高 阈值 时，系统进入“内部知 score≥ τ 表述。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 140,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "且最高 阈值 时，系统进入“内部知 score≥ τ 表述。系统对关键断言执行一致性检查（RAG 识优先”路径并执行答案生成与精校；否则自）：对缺乏证据支撑的断言， Consistency Check 动切换至外部补充路径，避免在证据不足的",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 141,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "ency Check 动切换至外部补充路径，避免在证据不足的条 以“当前可用来源中未发现明确依据”替代； 件下产生不可靠回答。该策略提升了问答稳定 对来源冲突的信息，标注冲突条目与处理原则 性与可解释性，并强化了复杂场景下的鲁棒性。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 142,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "突条目与处理原则 性与可解释性，并强化了复杂场景下的鲁棒性。 （如权威来源优先），并提示信息缺失点以便后 外外部部资资源源补补充充与与证证据据萃萃取取 续补采。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 143,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "便后 外外部部资资源源补补充充与与证证据据萃萃取取 续补采。最终输出采用统一的 模板， Markdown 当内部检索结果不足时，系统调用外部检 包含“核心答案—详细说明—冲突说明 补充建 / 索与抓取能力（如、、 议”等模块，并对输出长度施",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 144,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=7",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "补充建 / 索与抓取能力（如、、 议”等模块，并对输出长度施加约束以保证可 Spider Baidu Search meta_ 等）对论文库、标准库及高质量 读性。 browser_search",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": 145,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "· · 数智技术研究与应用 年 102 2025 交交互互知知识识沉沉淀淀 插插件件协协同同机机制制设设计计 系统对问答过程进行可追溯存档与版本化 为增强系统的知识获取与处理能力，本文 管理，最小存储单元包含｛，， 整合多类功能插件，并构建",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 146,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "本文 管理，最小存储单元包含｛，， 整合多类功能插件，并构建了“调用—证据归 id sys_platform，，，， 一—质量评分—融合调度”的协同框架，以实 uuid bstudio_create_time question answer",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 147,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "io_create_time question answer create_ ｝。入库采用写时去重与版本保留策略，保 现多源信息的高效整合与智能调度。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 148,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "写时去重与版本保留策略，保 现多源信息的高效整合与智能调度。具体而言， time 留同一问题的历史答案版本并附加证据来源与 内容检索类插件面向知网、百度、秘塔等平台 时间戳，以支持溯源与质量审计。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 149,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "件面向知网、百度、秘塔等平台 时间戳，以支持溯源与质量审计。同时构建主 进行跨源信息召回，返回带来源与时间戳的候 题、意图、难度与课程目标等多粒度索引，以 选结果，并结合语义相似度及权威性进行加权 提升相似问题的召回效率与知识推荐能力。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 150,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "似度及权威性进行加权 提升相似问题的召回效率与知识推荐能力。 排序，以保证检索内容的准确性与可靠性。链 接爬取类插件支持网页链接读取、动态页面 结结果果整整合合与与输输出出 （）抓取及结构化文本抽取，为外部证据池 SPA 系统最终输出以结构",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 151,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "取及结构化文本抽取，为外部证据池 SPA 系统最终输出以结构化方式呈现：核心解 提供原始材料，丰富知识来源。图像处理类插 答直接回应问题；详细说明推理链路与证据依 件则执行 与图表解析，将视觉信息转化为 OCR 据；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 152,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "证据依 件则执行 与图表解析，将视觉信息转化为 OCR 据；操作建议涵盖实验步骤、实现要点与关键 可检索的文本或结构化标签，从而提升图文混 图示解释；学习路径引导关联相关知识点与拓 合问题的解析能力。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 153,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "图示解释；学习路径引导关联相关知识点与拓 合问题的解析能力。最后，可视化类插件（如 展任务，促进知识深化与能力迁移。 脑图生成器）能够将筛选后的知识要 Tree Mind 智智能能体体核核心心控控制制模模块块设设计计 点转化为结构化脑图或知",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 154,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "体体核核心心控控制制模模块块设设计计 点转化为结构化脑图或知识图谱，增强教学交 互体验及认知可视化效果。通过上述多层次插 为提升系统在教学任务中的稳定性与可控 件的协同作用，系统在知识补全、信息融合与 性，本文设计了三类核心控制模块。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 155,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "系统在知识补全、信息融合与 性，本文设计了三类核心控制模块。 教学辅助方面展现出较强的综合能力。 意意图图识识别别与与路路由由控控制制模模块块 多多轮轮对对话话机机制制与与时时序序建建模模策策略略 系统不依赖单一“黑箱分类器”，而是基于 为",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 156,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "建建模模策策略略 系统不依赖单一“黑箱分类器”，而是基于 为支持多轮教学问答中的上下文连贯与意 “问题整理”节点输出的结构化标签（主体、诉 图一致性，系统在窗口式上下文传递的基础上， 求、约束等）驱动任务路由与策略选择。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 157,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "式上下文传递的基础上， 求、约束等）驱动任务路由与策略选择。检索模 引入可选的时序建模策略以增强对意图演化规 块返回候选列表，选择器依据最高相 output_list 律的刻画。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 158,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "选列表，选择器依据最高相 output_list 律的刻画。具体而言，隐马尔可夫模型（似度与阈值 判定路径：满足条件则进入“知识 hidden τ，）用于建模多轮对话的潜在 库优先”并调用“内容优化整理”节点进行教学 Markov mode",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 159,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "”并调用“内容优化整理”节点进行教学 Markov model HMM 意图状态转移，提供全局状态先验；长短期记 化重构；否则启动外部检索以补充证据。该机制 忆网络（，）用于对输 通过显式条件表达实现，便于解释与复现。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 160,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "忆网络（，）用于对输 通过显式条件表达实现，便于解释与复现。 long short⁃term memory LSTM 入语句与历史上下文进行时序编码，捕捉语义 上上下下文文管管理理模模块块 依赖与意图变化特征；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 161,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "捕捉语义 上上下下文文管管理理模模块块 依赖与意图变化特征；条件随机场（conditional 采用窗口式上下文传递机制保留默认 轮，）则在全局层面对序列输出施 3 random field CRF （可配置）历史问答，以增强语义连贯性并抑",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 162,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "field CRF （可配置）历史问答，以增强语义连贯性并抑制 加一致性约束，实现更稳定的意图序列预测。 三者协同可概括为“状态先验—上下文编码— 长会话冗余与性能衰减。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 163,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "协同可概括为“状态先验—上下文编码— 长会话冗余与性能衰减。相较于全量链路追踪， 全局解码”的层次化流程，从而提升连续提问 该轻量化策略更适合教学场景的稳定交互需求。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 164,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "从而提升连续提问 该轻量化策略更适合教学场景的稳定交互需求。 场景下的语义一致性与策略稳定性，并支持必 教教学学导导向向优优化化机机制制 要的主动澄清与动态引导。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 165,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "教教学学导导向向优优化化机机制制 要的主动澄清与动态引导。 在精校阶段依据学习者水平与教学目标对 3 实验分析与讨论 答案进行表达调整：面向初学者补充必要背景 与示例，面向高阶学习者突出流程要点与应用 为验证第 节所提出的“多智能体协同",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 166,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "习者突出流程要点与应用 为验证第 节所提出的“多智能体协同 双 2 + 约束；同时在证据一致性约束下压缩冗余、补 通路 多模态知识图谱（）”体系在软 RAG+ MMKG 齐逻辑链路，提升可学性与可用性。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 167,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=8",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "系在软 RAG+ MMKG 齐逻辑链路，提升可学性与可用性。 件工程教学场景中的有效性与可复现性，本文",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": 168,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=9",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "第 期 郭琴茹，等：基于多模态知识图谱的软件工程问答教学助手的设计与实现",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": 169,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=9",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "盖理解、应用、分析、评价四个层级，以保证 识别准确率与视觉幻觉率，以及课程目标 OCR 样本在知识点与认知目标上的代表性。 达成度、成绩分布与高达成度学生比例，用于 从任务类型看，语料包含操作类（题）、 检验系统在真实教学应用中的效果。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": 170,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "第 期 郭琴茹，等：基于多模态知识图谱的软件工程问答教学助手的设计与实现 · · 4 105 （）语义抽取：结合 与 目标 由 提升至，综合课程目标达成 2 chaxun wenshengtu⁃ 3 0.784 0.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 171,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "chaxun wenshengtu⁃ 3 0.784 0.795 插件对 继承、组件依赖、函数调用等 度亦由 提升至。为检验上述变化的 pian UML 0.780 0.790 关系进行解析；",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 172,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "的 pian UML 0.780 0.790 关系进行解析； 统计显著性，对启用智能体前后课程目标达成 （）上下文对齐：通过 与 度进行配对样本t检验，结果显示差异具有统计 3 Google Test Generate 插件实现图像语义与知",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 173,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "oogle Test Generate 插件实现图像语义与知识库向量对齐与 学意义（p）。该结果表明，引入智能体在 Tree Mind =0.0266 嵌入修正，以提升上下文一致性与逻辑完整性。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 174,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "=0.0266 嵌入修正，以提升上下文一致性与逻辑完整性。 知识补全、关键知识点解析以及学习迁移支持等 在包含 道图像类问题的实验评估中，本 方面对学生的学习成效产生了积极影响。进一步",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 175,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "文在传统性能指标的基础上进一步引入两项针对 计算综合效应量， ’ d 为 （Cohen s 2.04 95%CI 多模态理解能力的补充评价指标，以更全面地刻 ［， ］），说明智能体介入对课程目标达成 1.50 2.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 176,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "刻 ［， ］），说明智能体介入对课程目标达成 1.50 2.59 画系统在视觉信息解析与回答可靠性方面的表 度的提升具有较为显著的实际效应。 现。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 177,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "与回答可靠性方面的表 度的提升具有较为显著的实际效应。 现。其一为 识别准确率（），该 （）成绩分布优化：在引入智能体辅助教 OCR OCR Accuracy 2 指标通过计算图像中提取的文本内容与人工标 学后，学生成绩分布结构呈现出明显的",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 178,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "中提取的文本内容与人工标 学后，学生成绩分布结构呈现出明显的优化趋 注文本之间的匹配比例，来衡量模型对图像中 势。具体表现为，不及格率由 降至， 3.45% 0% 文字信息的识别与解析精度。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 179,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "格率由 降至， 3.45% 0% 文字信息的识别与解析精度。其二为视觉幻觉 分及以上成绩的学生比例由 提升至 70 86.21% 率（），该指标衡量模型。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 180,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "比例由 提升至 70 86.21% 率（），该指标衡量模型。同时，高分段学生人数显著增加， Visual Hallucination Rate 96.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 181,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "Visual Hallucination Rate 96.65% 在回答过程中生成虚构或错误视觉要素的比例， ～ 分区间人数由原来的 人增加至 人， 90 100 4 12 用于反映图像问答任务中模型输出的稳定性与 其占比由 提升至。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 182,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "用于反映图像问答任务中模型输出的稳定性与 其占比由 提升至。上述结果表明， 10.3% 18.0% 可信度。 智能体的引入在整体通过率提升与高分段学生 结果显示，多智能体 的 +Picture_RAG OCR 比例扩大方面均产生了积极影响。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 183,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "icture_RAG OCR 比例扩大方面均产生了积极影响。进一步采用 由 提升至，视觉幻觉率 Accuracy 75.62% 80.14% 卡方检验对启用智能体前后的成绩分布差异进 由 降至。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 184,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "14% 卡方检验对启用智能体前后的成绩分布差异进 由 降至。配对t检验表明差异具有统计 15% 3% 行统计检验，结果显示χ，对应p值为 显著性（p， ’ d），说明多智能体 ²=5.24 <0.05 Cohen s ≈0.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 185,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "明多智能体 ²=5.24 <0.05 Cohen s ≈0.6，虽未达到 的显著性水平，但已接 协同对视觉语义抽取与答案一致性具有正向作 0.0728 0.05 近统计显著阈值。结合成绩分布向高分段集中 用。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 186,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "8 0.05 近统计显著阈值。结合成绩分布向高分段集中 用。整体而言， 的引入使系统的 Picture_RAG 的变化趋势，可以推断，智能体所提供的个性 “文本增强式 ”进一步扩展为“视觉语义协 RAG 化学习支持与即时反馈机制在一定程度上",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 187,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "为“视觉语义协 RAG 化学习支持与即时反馈机制在一定程度上促进 同式 ”，在图像问答场景中增强了结构化理 RAG 了学生学习表现的改善。 解能力并降低了幻觉风险，为软件工程教学中 （）高达成度学生比例： ～ 分人数由 的可解释多模态问答提",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 188,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "（）高达成度学生比例： ～ 分人数由 的可解释多模态问答提供了方法依据。 3 90 100 人增至 人， ～ 分累计比例由 4 12 60 100 96.55% 教教学学层层成成效效分分析析 上升至。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 189,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "100 96.55% 教教学学层层成成效效分分析析 上升至。尽管卡方检验显示差异不显著 100% 为评估系统在真实教学中的作用，本文对 （χ，p），但结果仍提示系统对高 ²=0.137 =0.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 190,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "对 （χ，p），但结果仍提示系统对高 ²=0.137 =0.7117 比分析了“软件工程”课程未启用与启用智能 达成度学生比例具有潜在促进效果，后续可通 体两种教学情形。实验组与对照组均为同校计 过扩大样本量与延长干预周期进一步验证。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 191,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "组与对照组均为同校计 过扩大样本量与延长干预周期进一步验证。 算机专业本科生，授课教师、教学进度、课程 4 结语 内容、学时分配及考核权重（平时、项目 30%、期末）保持一致。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 192,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "容、学时分配及考核权重（平时、项目 30%、期末）保持一致。学生入学成绩（t 基于 平台，本文提出并实现了一种面 40% 30% = Coze，p）与班级规模（n，n）差异不 向软件工程课程的多模态智能教学系统。系统 0.42 =0.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 193,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "向软件工程课程的多模态智能教学系统。系统 0.42 =0.674 ₁=58 ₂=61 显著，从而保证样本同质性，使结果能够较为 通过工作流式多智能体协同机制，将文本与图 可靠地反映智能体教学体系的影响。",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 194,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "智能体协同机制，将文本与图 可靠地反映智能体教学体系的影响。 像 通路有机整合，实现对多模态教学问题 RAG （）课程目标达成度：启用智能体支持教 的统一解析与知识生成；并通过“问题识别—",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 195,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "学后，课程各项目标达成度整体呈现出稳定提 知识检索—答案生成—一致性精校—知识沉淀” 升的趋势。具体而言，课程目标 的达成度由 的闭环流程，提升了回答准确性、教学适配性",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 196,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=11",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "提升至，目标 由 提升至， 与系统可扩展性。实验结果表明，所提系统在 0.766 0.780 2 0.797 0.800",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": 197,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "· · 数智技术研究与应用 年 106 2025 文本生成质量稳定性、多模态识别一致性与教 edu.cn/CN/10.16183/j.cnki.jsjtu.2025.068.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 198,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "0.16183/j.cnki.jsjtu.2025.068. 学支持效果等方面表现更优，同时在课程目标 李华昱，付亚凤，闫阳，等，2022. 基于LEBERT的多模态 领域知识图谱构建［J］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 199,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "022. 基于LEBERT的多模态 领域知识图谱构建［J］. 计算机系统应用，31（11）： 达成度与成绩分布上呈现积极改善趋势。 79-90. 未来研究可从以下方向进一步完善： 孟凯凯，2025.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 200,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "90. 未来研究可从以下方向进一步完善： 孟凯凯，2025. 基于多模态知识图谱的实体链接系统设计 （）智能体角色精细化与动态调度：明确 1 与实现［D］. 石家庄：河北科技大学.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 201,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "与动态调度：明确 1 与实现［D］. 石家庄：河北科技大学. 不同智能体的功能边界与触发条件，构建面向 桑媛媛，2025. 多模态知识图谱赋能图书馆转型未来学习 问题类型与上下文状态的自适应协同策略。 中心：挑战与应对策略［J］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 202,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "与上下文状态的自适应协同策略。 中心：挑战与应对策略［J］. 图书馆理论与实践（4）： （）插件协同与知识闭环优化：优化跨通 55-64.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 203,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "道证据融合与质量评分机制，构建可持续更新 王会勇，论兵，张晓明，等，2020. 基于联合知识表示学习 的知识反馈与自学习闭环。 的多模态实体对齐［J］. 控制与决策，35（12）：2855- 2864.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 204,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "齐［J］. 控制与决策，35（12）：2855- 2864. （）教学反馈与自适应学习机制：将学生 3 王雪，张丽萍，闫盛，等，2025. 多模态知识图谱补全方法 交互日志与学习表现纳入分析，自动生成学习 综述［J/OL］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 205,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "交互日志与学习表现纳入分析，自动生成学习 综述［J/OL］.计算机应用，1-16［2025-7-10］. https: 画像与个性化建议以支撑过程性评价。 //doi.org/10.11772/j.issn.1001-9081.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 206,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "org/10.11772/j.issn.1001-9081.2025030273. （）多场景迁移与课程通用化：在软件工 杨阳蕊，潘世峰，刘雪梅，等，2025. 多模态知识图谱与大",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 207,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "程场景基础上，探索多智能体工作流在其他工 模型协同的水利工程风险应对决策推荐［J］. 水利学 科与计算机课程中的推广与适配。 报，56（4）：519-530. 综上所述，本文基于 平台构建的智能 张思禹，2024.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 208,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "0. 综上所述，本文基于 平台构建的智能 张思禹，2024. 基于多模态知识图谱的推荐系统研究 Coze 教学系统，实现了从单一文本问答向多模态协 ［D］. 杭州：杭州电子科技大学.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 209,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "从单一文本问答向多模态协 ［D］. 杭州：杭州电子科技大学. AIN Q U，CHATTIMA M A，BAKAR K G C，et al， 同理解的转变，为软件工程教学提供了一种可 2023.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 210,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "al， 同理解的转变，为软件工程教学提供了一种可 2023. Automatic construction of educational knowl⁃ 复现、可演化的智能体工作流模型，并为智能 edge graphs：a word embe",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 211,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "型，并为智能 edge graphs：a word embedding⁃based approach［J］. In⁃ 教学理论发展提供了新视角。从系统层面看， formation，14（10）：526.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 212,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "。从系统层面看， formation，14（10）：526. 本研究揭示了智能教学的三层演化逻辑：认知 BI Z，CHEN J，JIANG Y N，et al，2024.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 213,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "Z，CHEN J，JIANG Y N，et al，2024.CodeKGC：code 驱动（通过知识图谱与大模型融合实现语义理 language model for generative knowledge graph con⁃ 解）、语义",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 214,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "ive knowledge graph con⁃ 解）、语义协同（实现跨模态知识对齐与推理闭 struction［J］. ACM transactions on Asian and low⁃ 环）及反馈优化（基于交互反馈实现自学习与自 re",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 215,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "low⁃ 环）及反馈优化（基于交互反馈实现自学习与自 resource language information processing（TALLIP），23 进化）。这一体系展示了从“工具智能”向“认 （3）：3641850.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 216,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "这一体系展示了从“工具智能”向“认 （3）：3641850. CANAL⁃ESTEVE M，GUTIÉRREZ Y，2024. Educational 知智能”再到“协同智能”的发展趋势，为未 material to knowledge g",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 217,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "展趋势，为未 material to knowledge graph conversion：a methodol⁃ 来教育智能体的理论构建与实践应用提供了可 ogy to enhance digital education［C］ Proce",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 218,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "nce digital education［C］ Proceedings of 行路径。 ∥ the 1st Workshop on Knowledge Graphs and Large Language Models（KaLLM 2024",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 219,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "rge Language Models（KaLLM 2024）. Bangkok，Thailand： 参考文献： Association for Computational Linguistics：85-91.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 220,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "mputational Linguistics：85-91. 曹荣荣，柳林，于艳东，等，2025. 融合知识图谱的大语言 CHEN G M，LIAO Y T，ZHANG D，et al，2025a. Multi⁃ 模型研究综述［J］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 221,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "et al，2025a. Multi⁃ 模型研究综述［J］. 计算机应用研究，42（8）：2255- modal emotion recognition via the fusion of mamba 2266.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 222,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "via the fusion of mamba 2266. and liquid neural networks with cross⁃modal alignment 董磊，吴福居，史健勇，等，2025. 基于大语言模型的施工 ［J］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 223,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "福居，史健勇，等，2025. 基于大语言模型的施工 ［J］. Electronics，14（18）：3638. 安全多模态知识图谱的构建与应用［J］. 计算机工程 CHEN G M，QIAN Z X，QIU S，et al，2025b.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 224,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "M，QIAN Z X，QIU S，et al，2025b. A gated 与应用，61（9）：325-333. leaky integrate⁃and⁃fire spiking neural network based 高茂，张丽萍，2",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 225,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "neural network based 高茂，张丽萍，2022. 融合多模态资源的教育知识图谱的 on attention mechanism for multi⁃modal emotion rec⁃ 内涵、技术与应用研究［J］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 226,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "al emotion rec⁃ 内涵、技术与应用研究［J］. 计算机应用研究，39（8）： ognition［J］. Digital signal processing，165：105322. 2257-2267.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 227,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "cessing，165：105322. 2257-2267. CHEN G M，QIAN Z X，ZHANG D，et al，2025c. En⁃ 黄好阳，李飞，张恒郡，等，2025.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 228,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "，2025c. En⁃ 黄好阳，李飞，张恒郡，等，2025. 融合LLM与TLP的跨工 hancing robustness against adversarial attacks in multi⁃ 艺文档多模态知识图谱建模方法［J/OL",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 229,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "in multi⁃ 艺文档多模态知识图谱建模方法［J/OL］.上海交通 modal emotion recognition with spiking transformer 大学学报，1-21［2025-07-10］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 230,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=12",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "sformer 大学学报，1-21［2025-07-10］. https://xuebao.sjtu. ［J］. IEEE access，13：34584-34597.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": 231,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "第 期 郭琴茹，等：基于多模态知识图谱的软件工程问答教学助手的设计与实现 · · 4 107 CHEN Y，GE X K，YANG S L，et al，2023. A survey on tion［J］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 232,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "al，2023. A survey on tion［J］. PLOS one，19（7）：e0307647. multimodal knowledge graphs：construction，comple⁃ LI Q，JI C，GUO S",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 233,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "uction，comple⁃ LI Q，JI C，GUO S，et al，2023. Multi⁃modal knowledge tion and applications［ J］. Mathematics，11（8）：1815.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 234,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "s［ J］. Mathematics，11（8）：1815. graph transformer framework for multi⁃modal entity GAO X，ZHANG Z Y，LIU T，et al，2025.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 235,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "X，ZHANG Z Y，LIU T，et al，2025. OnlineMate：an alignment［C］ BOUAMOR H，PINO J，BALI K.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 236,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "nt［C］ BOUAMOR H，PINO J，BALI K. ∥ LLM⁃based multi⁃agent companion system for cogni⁃ Findings of the Association for Compu",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 237,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "s of the Association for Computational Linguis⁃ tive support in online learning［EB/OL］. https://arxiv. tics：EMNLP 2023.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 238,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "ttps://arxiv. tics：EMNLP 2023. Singapore：Association for Compu⁃ org/abs/2509.14803. tational Linguistics：987-999.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 239,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "tational Linguistics：987-999. GUO T Z，YANG Q W，WANG C，et al，2024. Knowled⁃ LU Y X，ZHAO W C，SUN N et al，2024.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 240,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "Y X，ZHAO W C，SUN N et al，2024. Enhancing mul⁃ geNavigator：leveraging large language models for en⁃ timodal knowledge gra",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 241,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "for en⁃ timodal knowledge graph representation learning hanced reasoning over knowledge graph［J］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 242,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "oning over knowledge graph［J］. Complex through triple contrastive learning （KG⁃MRI）［C］ & Intelligent Systems，10（5）：7063-",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 243,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "ntelligent Systems，10（5）：7063-7076. Proceedings of the Thirty⁃Third International Joint ∥ HOU B，LIN Y S，LI Y C，et al，202",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 244,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "HOU B，LIN Y S，LI Y C，et al，2025. KG-PLPPM：a Conference on Artificial Intelligence（IJCAI⁃24）［. S.l.：s.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 245,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "telligence（IJCAI⁃24）［. S.l.：s. knowledge graph⁃based personal learning path plan⁃ n.］：5963-5971.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 246,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "ning path plan⁃ n.］：5963-5971. ning method used in online learning［J］. Electronics，14 PICCIALLI F，CHIARO D，SARWAR S，et a",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 247,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "IALLI F，CHIARO D，SARWAR S，et al，2025. （2）：255. AgentAI：a comprehensive survey on autonomous JUDGE C S，KREWER F，O’DONNELL",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 248,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "s JUDGE C S，KREWER F，O’DONNELL M J，et al， agents in distributed AI for industry 4.0［J］. Expert sys⁃ 2024.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 249,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "stry 4.0［J］. Expert sys⁃ 2024. Multimodal artificial intelligence in medicine［J］. tems with applications，291：128404.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 250,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "with applications，291：128404. Kidney360，5（11）：1771-1779. VERMA P，MAURYA A K，YADAV R S，2024.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 251,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "A P，MAURYA A K，YADAV R S，2024. A survey KONSTAN J A，MILLER B N，MALTZ D，et al，1997.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 252,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "MILLER B N，MALTZ D，et al，1997. on energy⁃efficient workflow scheduling algorithms in GroupLens：applying collaborative fi",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 253,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "Lens：applying collaborative filtering to Usenet cloud computing［J］. Software：practice and experi⁃ new［s J］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 254,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "practice and experi⁃ new［s J］. Communications of the ACM，40（3）：77⁃87. ence，54（5）：637-682.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 255,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "（3）：77⁃87. ence，54（5）：637-682. LEE J L，WANG Y Q，LI J，et al，2024. Multimodal reason⁃ WOOLF B P，2008.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 256,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "imodal reason⁃ WOOLF B P，2008. Building intelligent interactive tu⁃ ing with multimodal knowledge graph［C］ Proceed⁃ tors",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 257,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "owledge graph［C］ Proceed⁃ tors：student⁃centered strategies for revolutionizing ∥ ings of the 62nd Annual Meeting of the",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 258,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "he 62nd Annual Meeting of the Association for e⁃learning［M］. San Francisco：Morgan Kaufmann Pub⁃ Computational Linguistic",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 259,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "Pub⁃ Computational Linguistics（ACL 2024）. Bangkok， lishers Inc. Thailand：Association for Computational Linguistics： XU",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 260,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "Computational Linguistics： XU J，YU H Q，FAN G S，2023. Uncertainty⁃aware sched⁃ 10767-10782.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 261,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "inty⁃aware sched⁃ 10767-10782. uling of real⁃time workflows under deadline con⁃ LEI Y H，MU H B，2024.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 262,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "line con⁃ LEI Y H，MU H B，2024. Analysis and optimization of a straints on multi⁃cloud systems［J］.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 263,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "nts on multi⁃cloud systems［J］. Concurrency and Stochastic Petri Net for air⁃rail intermodal transporta⁃ computation：prac",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": 264,
+    "doc_id": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf#page=13",
+    "source": "基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+    "file_type": "pdf",
+    "text": "l transporta⁃ computation：practice and experience，35（5）：e7562.",
+    "metadata": {
+      "path": "/Users/dyj/vscode/20260403_AI/RAG/rag-19/docs/基于多模态知识图谱的软件工程问答教学助手的设计与实现_郭琴茹.pdf",
+      "page": 13
+    }
+  }
+]
